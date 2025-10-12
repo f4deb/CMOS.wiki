@@ -1,12 +1,12 @@
-> main
+## main
 1. SERIAL
 2. LCD
 3. I2C
 
->SERIAL
+## SERIAL
 * eerzer
 1. ezrrze
 
-> LCD
+## LCD
 
-> I2C
+##  I2C
