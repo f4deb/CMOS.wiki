@@ -1,16 +1,7 @@
 # ESP32-WROOM-32E 16MB
 
-# Code FREERTOS
+# VSCODE ESP-IDF FREERTOS
 
-> main
-1. SERIAL
-2. LCD
-3. I2C
+# KICAD
 
->SERIAL
-* eerzer
-1. ezrrze
-
-> LCD
-
-> I2C
+# FREECAD
