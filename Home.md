@@ -1,7 +1,14 @@
 # ESP32-WROOM-32E 16MB
 
-# Code RTOS
+# Code FREERTOS
 
 > main
+1. SERIAL
+2. LCD
+3. I2C
 
-> d
+>SERIAL
+
+> LCD
+
+> I2C
