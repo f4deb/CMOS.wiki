@@ -8,6 +8,8 @@
 3. I2C
 
 >SERIAL
+* eerzer
+1. ezrrze
 
 > LCD
 
