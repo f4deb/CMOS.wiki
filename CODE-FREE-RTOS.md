@@ -1,7 +1,8 @@
 ## main
-1. SERIAL
-2. LCD
-3. I2C
+1. INIT
+2. SERIAL
+3. LCD
+4. I2C
 
 ## SERIAL
 * eerzer
