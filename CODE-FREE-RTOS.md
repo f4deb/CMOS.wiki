@@ -12,7 +12,12 @@
 
 ## UART
 
+ - Debug
+ - 115200 bauds
+
 ## CLOCK
+
+ - PCF8563
 
 ## IOBUTTONBOARD
 
