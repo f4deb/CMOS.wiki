@@ -8,14 +8,14 @@
 7. INTERFACE
 8. DEVICE
 
-##INIT
+### INIT
 
-## UART
+### UART
 
  - Debug
  - 115200 bauds
 
-## CLOCK
+### CLOCK
 
  - PCF8563
 
